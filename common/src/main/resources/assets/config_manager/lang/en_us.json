@@ -8,5 +8,7 @@
   "config_manager.reset_config": "Reset modpack's configs",
   "config_manager.warning.game_restart": "You will need to restart your game",
   "config_manager.warning.lose_some_config": "§eSome of your settings will be replaced with the modpack's defaults.§l Your current configs may be partially overwritten§r\n",
-  "config_manager.warning.lose_all_config": "§c§lAll of your current configs will be deleted and replaced entirely with the modpack's defaults§r\n"
+  "config_manager.warning.lose_all_config": "§c§lAll of your current configs will be deleted and replaced entirely with the modpack's defaults§r\n",
+  "modmenu.summaryTranslation.config_manager": "Ship configuration files in a simple and user-friendly way",
+  "modmenu.descriptionTranslation.config_manager": "A mod that allows modpack developers to ship configuration files without messing with user's preferences"
 }
